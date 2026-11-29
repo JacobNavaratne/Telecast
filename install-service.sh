@@ -2,13 +2,13 @@
 # Put Telecast on this machine as a systemd service, so it comes back after a reboot
 # or a crash. Run it again any time to update: it pulls, rebuilds and restarts.
 #
-#   curl -fsSL https://raw.githubusercontent.com/SmartSparkCoding/Telecast/main/install-service.sh | sudo bash
+#   curl -fsSL https://raw.githubusercontent.com/JacobNavaratne/Telecast/main/install-service.sh | sudo bash
 #
 # Override anything by putting it in front of bash:
 #   curl -fsSL .../install-service.sh | sudo PORT=8080 TELECAST_PIN=4821 bash
 set -euo pipefail
 
-REPO="${REPO:-https://github.com/SmartSparkCoding/Telecast.git}"
+REPO="${REPO:-https://github.com/JacobNavaratne/Telecast.git}"
 BRANCH="${BRANCH:-main}"
 DIR="${DIR:-/opt/telecast}"
 PORT_GIVEN="${PORT:-}"
