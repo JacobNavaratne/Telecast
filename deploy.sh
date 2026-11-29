@@ -3,7 +3,7 @@
 # Run it again any time to update: it pulls, rebuilds and restarts.
 set -euo pipefail
 
-REPO="${REPO:-https://github.com/SmartSparkCoding/Telecast.git}"
+REPO="${REPO:-https://github.com/JacobNavaratne/Telecast.git}"
 BRANCH="${BRANCH:-main}"
 DIR="${DIR:-$HOME/telecast}"
 PORT="${PORT:-12345}"

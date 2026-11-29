@@ -60,7 +60,7 @@ and don't put it on a poster.
 ### One command on a Linux server
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/SmartSparkCoding/Telecast/main/deploy.sh | bash
+curl -fsSL https://raw.githubusercontent.com/JacobNavaratne/Telecast/main/deploy.sh | bash
 ```
 
 It needs `git` and `curl` (or `wget`). If the machine has no Node 22 or newer, the script downloads one
@@ -83,7 +83,7 @@ installer instead.
 ### One command, and systemd keeps it up
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/SmartSparkCoding/Telecast/main/install-service.sh | sudo bash
+curl -fsSL https://raw.githubusercontent.com/JacobNavaratne/Telecast/main/install-service.sh | sudo bash
 ```
 
 Clones into `/opt/telecast`, installs and builds, writes `/etc/telecast.env`, then installs and starts
@@ -95,7 +95,7 @@ again to update: it pulls, rebuilds and restarts, and it keeps the PIN and port 
 
 ```bash
 PORT=8080 TELECAST_PIN=4821 PUBLIC_URL=https://screens.example.com \
-  curl -fsSL https://raw.githubusercontent.com/SmartSparkCoding/Telecast/main/install-service.sh | sudo -E bash
+  curl -fsSL https://raw.githubusercontent.com/JacobNavaratne/Telecast/main/install-service.sh | sudo -E bash
 ```
 
 `PUBLIC_URL` matters when something sits in front of the server: the panel refuses writes whose
